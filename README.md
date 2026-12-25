@@ -11,6 +11,10 @@ Para quien dirige la banda: prepara la noche, reparte las tareas y deja que el a
 > [!NOTE]
 > **[Descargar la versión 2.0.0](https://github.com/kiljaiden/WargamesDominion/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Wargames Dominion en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Planes por jefe
