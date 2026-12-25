@@ -87,6 +87,8 @@ D:OnLoad(function()
   D.MinimapButton = UI.MinimapButton({ name = "WargamesDominionMinimap", texture = D.MEDIA .. "LogoOrbe", saved = function() return D.db.minimap end,
     onClick = function(s, m) if m == "RightButton" then D.QuickMenu(s) else D.Window:Toggle() end end,
     tip = { "Wargames Dominion", "Clic: abrir la ventana", "Clic derecho: pull, ¿listos?, marcas...", "Arrastra para moverlo" } })
+  ns.Letra.escalaPropia = { leer = function() return D.db.window.scale or 1 end, poner = function(v) D.db.window.scale = v; if D.Window and D.Window.frame then D.Window:Fit() end end }
+  ns.Letra.hayBarras = true
   ns.Letra:Init(function() return D.db.letra end)
   ns.Letra:Add("WargamesDominionFrame"); ns.Letra:Add("WargamesDominionCard"); ns.Letra:Add("WargamesDominionBar")
 end)

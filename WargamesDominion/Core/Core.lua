@@ -7,7 +7,7 @@ ns.D = D
 _G.WargamesDominion = D
 
 D.name = ADDON
-D.version = GetAddOnMetadata(ADDON, "Version") or "2.0.0"
+D.version = GetAddOnMetadata(ADDON, "Version") or "2.0.1"
 D.MEDIA = "Interface\\AddOns\\" .. ADDON .. "\\Media\\"
 D.PREFIX = "WGD"
 D.CREDITO = "Creado por Don Arequipa\nLíder de la Comunidad Wargames"

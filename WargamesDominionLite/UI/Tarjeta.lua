@@ -113,7 +113,7 @@ function Bar:Create()
   f.bg = UI.Tex(f, "BACKGROUND", C.bg, 0.9); f.bg:SetAllPoints(); f.edge = UI.Border(f, C.line)
   local h = CreateFrame("Button", nil, f)
   h:SetHeight(24); h:SetPoint("TOPLEFT"); h:SetPoint("TOPRIGHT")
-  h.hp = UI.Tex(h, "BACKGROUND", C.accent, 0.45); h.hp:SetPoint("TOPLEFT", 1, -1); h.hp:SetPoint("BOTTOMLEFT", 1, 0); h.hp:SetWidth(1)
+  h.hp = UI.Tex(h, "BACKGROUND", C.accent, 0.45); if ns.Letra and ns.Letra.Barra then ns.Letra:Barra(h.hp) end; h.hp:SetPoint("TOPLEFT", 1, -1); h.hp:SetPoint("BOTTOMLEFT", 1, 0); h.hp:SetWidth(1)
   h.logo = h:CreateTexture(nil, "ARTWORK"); h.logo:SetWidth(20); h.logo:SetHeight(20); h.logo:SetPoint("LEFT", 3, 0); h.logo:SetTexture(D.MEDIA .. "LogoOrbe")
   h.r = UI.Line(h, 11, C.gold); h.r:SetPoint("RIGHT", -24, 0)
   h.t = UI.Line(h, 12); h.t:SetPoint("LEFT", 28, 0); h.t:SetPoint("RIGHT", -96, 0)
@@ -223,3 +223,18 @@ D:On("WGD_GAME", function(state, mine, leader)
   else return end
   pop:Show(); PlaySound("ReadyCheck")
 end)
+
+-- Sitios de las ventanas flotantes: JaidenUI+ los lee y los reparte para que nada se pise.
+-- Cada uno: { id, nombre, ctx = "siempre"|"banda"|"jcj"|"mundo", w, h, marco(), esc(), leer(), poner(pos) }; pos = { punto, relativo, x, y } o nil (de serie)
+do
+	local E = _G.WargamesEstilo or {}; _G.WargamesEstilo = E; E.sitios = E.sitios or {}
+	E.sitios.WargamesDominion = function()
+		if not D.db then return {} end
+		local function sitio(id, nombre, clave, h, w, o, serie)
+			local d = D.db[clave]
+			return { id = id, nombre = nombre, ctx = "banda", w = w, h = h, marco = function() return o.f end, esc = function() return d.scale or 1 end,
+				leer = function() return d.point end, poner = function(p) d.point = p; if o.f then place(o.f, function() return D.db[clave] end, unpack(serie)) end end }
+		end
+		return { sitio("tarjeta", "Mi tarjeta", "card", 190, 270, Card, { "RIGHT", UIParent, "RIGHT", -40, 120 }), sitio("barra", "Barra de mando", "bar", 90, W, Bar, { "TOP", UIParent, "TOP", 0, -120 }) }
+	end
+end

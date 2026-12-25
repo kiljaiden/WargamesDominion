@@ -119,7 +119,7 @@ local function build(pg)
     l.n = UI.Line(l, 12); l.n:SetPoint("LEFT"); l.n:SetText(r[2])
     l.v = UI.Line(l, 12, C.gold); l.v:SetPoint("RIGHT")
     l.bg = UI.Tex(l, "BACKGROUND", C.rail); l.bg:SetPoint("LEFT", 78, 0); l.bg:SetWidth(130); l.bg:SetHeight(10)
-    l.f = UI.Tex(l, "ARTWORK", r[3]); l.f:SetPoint("LEFT", l.bg, "LEFT"); l.f:SetHeight(10)
+    l.f = UI.Tex(l, "ARTWORK", r[3]); if ns.Letra and ns.Letra.Barra then ns.Letra:Barra(l.f) end; l.f:SetPoint("LEFT", l.bg, "LEFT"); l.f:SetHeight(10)
     pg.comp[r[1]] = l
   end
   local sz = UI.Choice(comp, 170, { { "10", "Banda de 10" }, { "25", "Banda de 25" }, { "x", "A mi medida" } }, function()

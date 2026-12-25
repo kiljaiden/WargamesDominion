@@ -206,6 +206,7 @@ local function buildS(pg)
   local LT = ns.Letra
   row(c, "Letra", UI.Choice(c, 160, function() return LT.FontList() end, function() return D.db.letra.font or "" end, function(v) LT:Set("font", v) end))
   row(c, "Tamaño de letra", UI.Slider(c, 150, 0.8, 1.3, 0.05, function() return D.db.letra.letra or 1 end, function(v) LT:Set("letra", v) end))
+  if LT.BarList then row(c, "Barras", UI.Choice(c, 160, function() return LT.BarList() end, function() return D.db.letra.barra or "" end, function(v) LT:Set("barra", v) end)) end
   local ps = UI.Button(c, "Recolocar ventana, tarjeta y barra", 268, 26, "soft", function()
     D.db.window.point, D.db.card.point, D.db.bar.point = nil, nil, nil; D.Window:Fit()
     if D.Card.f then D.Card.f:Hide() end if D.Bar.f then D.Bar.f:Hide(); D.Bar:Apply() end end); ps:SetPoint("TOPLEFT", 14, c.y - 4)

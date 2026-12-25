@@ -4,7 +4,7 @@
 ## Notes: Raid leading made easy: a guided raid night, drag-and-drop boss plans, automatic rotations, stand-ins, groups, loot and a self-written raid log.
 ## Notes-esES: Dirige tu banda paso a paso: planes por jefe arrastrando jugadores, turnos que avanzan solos, relevos, grupos, botín y un diario que se escribe solo.
 ## Notes-esMX: Dirige tu banda paso a paso: planes por jefe arrastrando jugadores, turnos que avanzan solos, relevos, grupos, botín y un diario que se escribe solo.
-## Version: 2.0.0
+## Version: 2.0.1
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)
 ## IconTexture: Interface\AddOns\WargamesDominion\Media\Logo
 ## SavedVariables: WargamesDominionDB
