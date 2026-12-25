@@ -1,0 +1,26 @@
+## Interface: 30300
+## Title: |cffffca60Wargames|r Dominion |cff33bfffLite|r
+## Notes: Dirige tu banda en tres pasos: reparte, envía y pull. Mismo motor y mismos mensajes que Dominion. Si el completo está activado, se queda en reposo.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\WargamesDominionLite\Media\Logo
+## SavedVariables: WargamesDominionLiteDB, WargamesDominionLiteDBPuente
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+
+Inicio.lua
+Canal.lua
+Core\Core.lua
+Core\Datos.lua
+Core\Importar.lua
+Core\Plan.lua
+Core\Mando.lua
+Core\Combate.lua
+Core\Grupos.lua
+Core\Diario.lua
+Core\Botin.lua
+Core\Gente.lua
+Core\Anuncios.lua
+UI\Interfaz.lua
+UI\Letra.lua
+Dominion.lua
+UI\Tarjeta.lua

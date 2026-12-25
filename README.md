@@ -9,7 +9,7 @@ Para quien dirige la banda: prepara la noche, reparte las tareas y deja que el a
 ![versión](https://img.shields.io/badge/versión-2.0.0-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> Los archivos de descarga se subirán pronto. Esta página ya explica todo lo que ofrece el addon.
+> **[Descargar la versión 2.0.0](https://github.com/kiljaiden/WargamesDominion/releases/latest)**
 
 ## Funciones
 
@@ -66,7 +66,7 @@ Para quien dirige la banda: prepara la noche, reparte las tareas y deja que el a
 
 ## Instalación
 
-1. Descarga el archivo cuando esté disponible y descomprímelo.
+1. Descarga el ZIP de la [última versión](https://github.com/kiljaiden/WargamesDominion/releases/latest) y descomprímelo.
 2. Copia la carpeta en `World of Warcraft/Interface/AddOns`:
    - `WargamesDominion`
 3. Reinicia el juego y activa el addon en la pantalla de personajes.

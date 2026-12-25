@@ -1,0 +1,36 @@
+## Interface: 30300
+## Title: |cffffca60Wargames|r Dominion
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Notes: Raid leading made easy: a guided raid night, drag-and-drop boss plans, automatic rotations, stand-ins, groups, loot and a self-written raid log.
+## Notes-esES: Dirige tu banda paso a paso: planes por jefe arrastrando jugadores, turnos que avanzan solos, relevos, grupos, botín y un diario que se escribe solo.
+## Notes-esMX: Dirige tu banda paso a paso: planes por jefe arrastrando jugadores, turnos que avanzan solos, relevos, grupos, botín y un diario que se escribe solo.
+## Version: 2.0.0
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## IconTexture: Interface\AddOns\WargamesDominion\Media\Logo
+## SavedVariables: WargamesDominionDB
+## OptionalDeps: WargamesDominionLite, RaidDominion-main, Centinela, EternalReapers, RaidRollRemix, PathwatchRaidTools, WargamesSuite, WargamesReglas, WargamesBuscadorBandas, DBM-Core
+## X-Website: Comunidad Wargames
+
+Canal.lua
+Puente.lua
+Core\Core.lua
+Core\Datos.lua
+Core\Importar.lua
+Core\Plan.lua
+Core\Mando.lua
+Core\Combate.lua
+Core\Grupos.lua
+Core\Diario.lua
+Core\Botin.lua
+Core\Gente.lua
+Core\Anuncios.lua
+UI\Interfaz.lua
+UI\Letra.lua
+UI\Ventana.lua
+UI\Tarjeta.lua
+Paginas\Hoy.lua
+Paginas\Plan.lua
+Paginas\Grupos.lua
+Paginas\Bandas.lua
+Paginas\Botin.lua
+Paginas\Ajustes.lua
