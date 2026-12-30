@@ -2,7 +2,7 @@
 ## Title: |cffffca60Wargames|r Dominion |cff33bfffLite|r
 ## Notes: Dirige tu banda en tres pasos: reparte, envía y pull. Mismo motor y mismos mensajes que Dominion. Si el completo está activado, se queda en reposo.
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 1.0.1
+## Version: 1.0.2
 ## IconTexture: Interface\AddOns\WargamesDominionLite\Media\Logo
 ## SavedVariables: WargamesDominionLiteDB, WargamesDominionLiteDBPuente
 ## X-License: Todos los derechos reservados (ver LICENCIA.txt)

@@ -6,10 +6,10 @@
 
 Para quien dirige la banda: prepara la noche, reparte las tareas y deja que el addon avise a cada uno.
 
-![versión](https://img.shields.io/badge/versión-2.0.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-2.0.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 2.0.1](https://github.com/kiljaiden/WargamesDominion/releases/latest)**
+> **[Descargar la versión 2.0.2](https://github.com/kiljaiden/WargamesDominion/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Wargames Dominion en el juego" width="900">
@@ -77,7 +77,7 @@ Para quien dirige la banda: prepara la noche, reparte las tareas y deja que el a
 
 ## Versión Lite
 
-También habrá una versión Lite (1.0.1), más sencilla y ligera, en la carpeta `WargamesDominionLite`.
+Hay una versión Lite, más sencilla y ligera, en la carpeta `WargamesDominionLite`. Su ZIP está en la misma página de descarga.
 
 ## Familia Wargames
 
